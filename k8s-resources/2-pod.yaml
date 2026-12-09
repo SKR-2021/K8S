@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Pod
 metadata:
   name: nginx
-  Namespace: dotmart
+  namespace: dotmart
   labels:
     name: nginx
     project: dotmart
