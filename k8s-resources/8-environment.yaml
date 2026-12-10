@@ -21,7 +21,7 @@ spec:
         memory: "100Mi"
         cpu: "120m"
     env:
-    - project: dotmart
+    - name: dotmart
       value: "8hours"
-    - trainer: KK
+    - name: KK
       value: midrand
