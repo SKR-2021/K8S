@@ -4,5 +4,7 @@ metadata:
   name: nginx-error
 spec:
   containers:
-  - name: nginx
-    image: ninxxx
+  # - name: nginx
+  #   image: ninxxx
+  - name: almalinux
+    image: almalinux:9
