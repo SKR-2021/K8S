@@ -5,3 +5,8 @@ metadata:
   annotations:
     jenkins.url: "https://jenkins.dotmart.com/build/46_"
     imageregistry: "https://hub.docker.com/"
+spec:
+  containers:
+  - name: annotations
+    image: nginx
+    
