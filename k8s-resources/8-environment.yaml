@@ -21,6 +21,6 @@ spec:
         memory: "100Mi"
         cpu: "120m"
     env:
-      project: dotmart
+    - project: dotmart
       duration: "8hours"
       trainer: "KK"
