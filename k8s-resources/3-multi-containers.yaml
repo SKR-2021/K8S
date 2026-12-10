@@ -11,4 +11,3 @@ spec:
   - name: almalinux
     image: almalinux:9
     sleeep: ["sleep","1000"]
-  
