@@ -6,6 +6,9 @@ spec:
   containers:
   - name: nginx-con
     image: nginx
+  - name: alma
+    image: almalinux:9
+    command: ["sleep", "1000"]
     resources:
       requests:
         memory: "64Mi"
