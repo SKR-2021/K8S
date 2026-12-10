@@ -10,6 +10,6 @@ spec:
     image: nginx
   - name: almalinux
     image: almalinux:9
-    sleeep: ["sleep", "1000"]
+    sleeep: ["sleep","1000"]
     ports:
     - containerPort: 80
