@@ -48,7 +48,7 @@ spec:
     kind: ReplicaSet
     name: vpa-single-rs
   updatePolicy:
-    updateMode: Off
+    updateMode: "Off"
   resourcePolicy:
     containerPolicies:
       - containerName: resource-consumer
