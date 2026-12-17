@@ -11,3 +11,12 @@ managedNodeGroups:
     desiredCapacity: 2
     maxSize: 2
     spot: true
+
+
+# Upgrade nodegroup 
+# eksctl scale nodegroup \
+#   --cluster dotmart-dev \
+#   --name dotmart-ng \
+#   --nodes 2 \
+#   --nodes-min 1 \
+#   --nodes-max 2
