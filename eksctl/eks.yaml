@@ -6,9 +6,9 @@ metadata:
     region: us-east-1
 managedNodeGroups:
   - name: dotmart-ng
-    instanceTypes: ["t3.small", "t3.small"]
+    instanceTypes: ["t3.small"]
     minSize: 1
-    desiredCapacity: 2
-    maxSize: 3
+    desiredCapacity: 1
+    maxSize: 2
     spot: true
 
