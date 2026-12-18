@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: configmap-demo
+spec:
+- name: nginx
+  image: nginx
+  envFrom:
+  - configMapRef:
+      name: pod-configmap
