@@ -3,8 +3,9 @@ kind: Pod
 metadata:
   name: configmap-demo
 spec:
-- name: nginx
-  image: nginx
-  envFrom:
-  - configMapRef:
-      name: pod-configmap
+  containers:
+  - name: nginx
+    image: nginx
+    envFrom:
+    - configMapRef:
+        name: pod-configmap
