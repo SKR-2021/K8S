@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: nginx-rs
+  # These are replica set lables 
+  labels:
+    purpose: rs-demo
+    project: dotmart
+spec:
+  replicas: 2
+  selector:
+  # These lables are used to select pods
+    matchLabels:
+      purpose: rs-demo
+      project: dotmart
+  # Pod defination 
+  template:
+    metadata:
+      lables:
+        purpose: rs-demo
+        project: dotmart
+    spec:
+      containers:
+      - name: nginx
+        image: nginx
