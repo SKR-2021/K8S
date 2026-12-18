@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: pod-svc
+  name: pod-svc-demo
   # These labels are used to register this pod with services
   labels:
     project: dotmart
@@ -12,5 +12,3 @@ spec:
   - name: nginx
     image: nginx
   
-
-
