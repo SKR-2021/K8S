@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pod-configmap
+data:
+  COURSE: "K8S"
+  TRAINER: "Karunakar"
+  DURATION: "2-months"
+  ENVIRONMENT: "DEV"
