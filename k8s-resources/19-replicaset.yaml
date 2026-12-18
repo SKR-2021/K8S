@@ -16,7 +16,7 @@ spec:
   # Pod defination 
   template:
     metadata:
-      lables:
+      labels:
         purpose: rs-demo
         project: dotmart
     spec:
