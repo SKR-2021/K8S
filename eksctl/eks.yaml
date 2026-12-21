@@ -8,7 +8,7 @@ managedNodeGroups:
   - name: dotmart-ng
     instanceTypes: ["t3.small"]
     minSize: 1
-    desiredCapacity: 2
+    desiredCapacity: 1
     maxSize: 2
     spot: true
 
