@@ -21,7 +21,7 @@ spec:
           volumeMounts:
             - name: catalogue-config-volume
               mountPath: /etc/catalogue-config
-              # subPath: DB_HOST
+              subPath: DB_HOST
               readOnly: true
 
       volumes:

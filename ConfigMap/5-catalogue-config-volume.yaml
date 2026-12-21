@@ -3,6 +3,6 @@ kind: ConfigMap
 metadata:
   name: catalogue-config
 data:
-  DB_HOST: mongodb-prod
+  DB_HOST: mongodb-test
   DB_PORT: "27017"
   APP_ENV: dev
