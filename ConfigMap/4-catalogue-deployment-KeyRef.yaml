@@ -21,11 +21,11 @@ spec:
             - name: DB_HOST
               valueFrom:
                 configMapKeyRef:
-                  name: catalogue-config
+                  name: catalogue-config-2
                   key: DB_HOST
 
             - name: DB_PORT
               valueFrom:
                 configMapKeyRef:
-                  name: catalogue-config
+                  name: catalogue-config-2
                   key: DB_PORT
