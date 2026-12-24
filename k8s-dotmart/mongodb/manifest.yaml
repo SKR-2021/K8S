@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-dp
+  namespace: dotmart
+  # These are replica set lables 
+  labels:
+    project: dotmart
+    component: mongodb
+    tier: db
+spec:
+  replicas: 3
+  selector:
+  # These lables are used to select pods
+    matchLabels:
+      project: dotmart
+      component: mongodb
+      tier: db
+  # Pod defination 
+  template:
+    metadata:
+      labels:
+        project: dotmart
+        component: mongodb
+        tier: db
+    spec:
+      containers:
+      - name: mongodb
+        image: karunakar2000/mongodb:v3
