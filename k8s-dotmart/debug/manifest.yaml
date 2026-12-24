@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: debug
+  namespace: dotmart
+  labels:
+    name: debug
+    project: dotmart
+spec:
+  containers:
+  - name: debug
+    image: karunakar2000/debug:v1
