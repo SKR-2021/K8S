@@ -10,3 +10,4 @@ spec:
   containers:
   - name: debug
     image: karunakar2000/debug:v1
+    imagePullPolicy: Always
