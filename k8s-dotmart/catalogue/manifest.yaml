@@ -27,6 +27,7 @@ spec:
       containers:
       - name: catalogue
         image: karunakar2000/catalogue:v3
+        imagePullPolicy: Always
         ports:
         - name: liveness-port
           containerPort: 8080

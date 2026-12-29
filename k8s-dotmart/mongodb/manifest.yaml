@@ -27,6 +27,7 @@ spec:
       containers:
       - name: mongodb
         image: karunakar2000/mongodb:v3
+        imagePullPolicy: Always
         readinessProbe:
           tcpSocket:
             port: 27017
