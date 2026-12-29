@@ -1,4 +1,4 @@
-resource "aws_instance" "docker" {
+resource "aws_instance" "k8s" {
   ami           = "ami-0055977a6e828a4f4"
   instance_type = "t3.micro"
 
@@ -9,6 +9,6 @@ resource "aws_instance" "docker" {
   user_data = file("script.sh")
 
   tags = {
-    Name = "docker-vm"
+    Name = "kubernetes-vm"
   }
 }
