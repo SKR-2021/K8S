@@ -1,0 +1,56 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mysql
+  namespace: dotmart
+  # These are replica set lables 
+  labels:
+    project: dotmart
+    component: mysql
+    tier: db
+spec:
+  replicas: 1
+  selector:
+  # These lables are used to select pods
+    matchLabels:
+      project: dotmart
+      component: mysql
+      tier: db
+  # Pod defination 
+  template:
+    metadata:
+      labels:
+        project: dotmart
+        component: mysql
+        tier: db
+    spec:
+      containers:
+      - name: mysql
+        image: karunakar2000/mysql:v3
+        imagePullPolicy: Always
+        readinessProbe:
+          tcpSocket:
+            port: 3306
+          initialDelaySeconds: 15
+          periodSeconds: 15
+        livenessProbe:
+          tcpSocket:
+            port: 3306
+          initialDelaySeconds: 30
+          periodSeconds: 15
+---
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql-svc
+  namespace: dotmart
+spec:
+  selector:
+    project: dotmart
+    component: mysql
+    tier: db
+  ports:
+    - protocol: TCP
+      port: 3306 # service port
+      targetPort: 3306 # container port
