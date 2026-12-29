@@ -53,10 +53,10 @@ spec:
           - name: mysql-config
             mountPath: /etc/my.cnf.d/custom.cnf
             subPath: my.cnf
-    volumes:
-      - name: mysql-config
-        configMap:
-          name: mysql
+      volumes:
+        - name: mysql-config
+          configMap:
+            name: mysql
 
 ---
 apiVersion: v1
