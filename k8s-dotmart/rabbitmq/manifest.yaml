@@ -1,0 +1,56 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rabbitmq
+  namespace: dotmart
+  # These are replica set lables 
+  labels:
+    project: dotmart
+    component: rabbitmq
+    tier: db
+spec:
+  replicas: 1
+  selector:
+  # These lables are used to select pods
+    matchLabels:
+      project: dotmart
+      component: rabbitmq
+      tier: db
+  # Pod defination 
+  template:
+    metadata:
+      labels:
+        project: dotmart
+        component: rabbitmq
+        tier: db
+    spec:
+      containers:
+      - name: rabbitmq
+        image: rabbitmq:3
+        imagePullPolicy: Always
+        readinessProbe:
+          tcpSocket:
+            port: 5672
+          initialDelaySeconds: 15
+          periodSeconds: 10
+        livenessProbe:
+          tcpSocket:
+            port: 5672
+          initialDelaySeconds: 20
+          periodSeconds: 15
+---
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: rabbitmq-svc
+  namespace: dotmart
+spec:
+  selector:
+    project: dotmart
+    component: rabbitmq
+    tier: db
+  ports:
+    - protocol: TCP
+      port: 5672 # service port
+      targetPort: 5672 # container port
