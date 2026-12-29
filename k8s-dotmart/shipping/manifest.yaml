@@ -36,7 +36,7 @@ spec:
     spec:
       containers:
       - name: shipping
-        image: karunakar2000/shipping:v3
+        image: karunakar2000/shipping:v4
         imagePullPolicy: Always
         envFrom:
         - configMapRef:
