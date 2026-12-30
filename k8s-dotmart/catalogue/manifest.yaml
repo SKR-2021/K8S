@@ -11,7 +11,7 @@ data:
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: catalogue-dp
+  name: catalogue
   namespace: dotmart
   # These are replica set lables 
   labels:
@@ -61,7 +61,7 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: catalogue-svc
+  name: catalogue
   namespace: dotmart
 spec:
   selector:
