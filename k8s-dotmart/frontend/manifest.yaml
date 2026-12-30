@@ -7,7 +7,7 @@ metadata:
   labels:
     project: dotmart
     component: frontend
-    tier: backend
+    tier: frontend
 spec:
   replicas: 1
   selector:
@@ -15,14 +15,14 @@ spec:
     matchLabels:
       project: dotmart
       component: frontend
-      tier: backend
+      tier: frontend
   # Pod defination 
   template:
     metadata:
       labels:
         project: dotmart
         component: frontend
-        tier: backend
+        tier: frontend
     spec:
       containers:
       - name: frontend
@@ -50,10 +50,11 @@ metadata:
   name: frontend
   namespace: dotmart
 spec:
+  type: LoadBalancer
   selector:
     project: dotmart
     component: frontend
-    tier: backend
+    tier: frontend
   ports:
     - protocol: TCP
       port: 80 # service port
