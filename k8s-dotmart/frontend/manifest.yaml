@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: karunakar2000/frontend:v3
+        image: karunakar2000/frontend:v1
         imagePullPolicy: Always
         ports:
         - name: liveness-port
