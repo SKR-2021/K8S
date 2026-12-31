@@ -101,7 +101,7 @@ spec:
         imagePullPolicy: Always
         ports:
         - name: liveness-port
-          containerPort: 80
+          containerPort: 8080
         readinessProbe:
           httpGet:
             path: /
@@ -137,4 +137,4 @@ spec:
   ports:
     - protocol: TCP
       port: 80 # service port
-      targetPort: 80 # container port
+      targetPort: 8080 # container port
